@@ -18,3 +18,5 @@ Welcome to the Team-2 wiki!
 ![](https://user-images.githubusercontent.com/42925066/49442066-319ac780-f77d-11e8-8f32-2ee54f331055.PNG)
 
 ![](https://user-images.githubusercontent.com/42925066/49442173-88080600-f77d-11e8-9ac6-0256d3f7149d.PNG)
+
+![](https://user-images.githubusercontent.com/42925066/49442301-f2b94180-f77d-11e8-83aa-16479110bf15.PNG)
